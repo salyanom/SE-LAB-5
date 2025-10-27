@@ -1,11 +1,12 @@
 import json
-import logging
+#import logging 
+#fix 4
 from datetime import datetime
 
 # Global variable
 stock_data = {}
 
-def addItem(item="default", qty=0, logs=[]):
+def addItem(item="default", qty=0, logs=None): #fix 2
     if not item:
         return
     stock_data[item] = stock_data.get(item, 0) + qty
@@ -16,7 +17,7 @@ def removeItem(item, qty):
         stock_data[item] -= qty
         if stock_data[item] <= 0:
             del stock_data[item]
-    except:
+    except KeyError: #fix 3
         pass
 
 def getQty(item):
@@ -56,6 +57,7 @@ def main():
     saveData()
     loadData()
     printData()
-    eval("print('eval used')")  # dangerous
+    #eval("print('eval used')")  # dangerous
+    # fix 1
 
 main()

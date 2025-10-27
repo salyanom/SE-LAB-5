@@ -1,0 +1,17 @@
+inventory_system.py:2:1: E265 block comment should start with '# '
+inventory_system.py:2:16: W291 trailing whitespace
+inventory_system.py:3:1: E265 block comment should start with '# '
+inventory_system.py:9:1: E302 expected 2 blank lines, found 1
+inventory_system.py:9:47: E261 at least two spaces before inline comment
+inventory_system.py:9:48: E262 inline comment should start with '# '
+inventory_system.py:15:1: E302 expected 2 blank lines, found 1
+inventory_system.py:20:21: E261 at least two spaces before inline comment
+inventory_system.py:20:22: E262 inline comment should start with '# '
+inventory_system.py:23:1: E302 expected 2 blank lines, found 1
+inventory_system.py:26:1: E302 expected 2 blank lines, found 1
+inventory_system.py:32:1: E302 expected 2 blank lines, found 1
+inventory_system.py:37:1: E302 expected 2 blank lines, found 1
+inventory_system.py:42:1: E302 expected 2 blank lines, found 1
+inventory_system.py:49:1: E302 expected 2 blank lines, found 1
+inventory_system.py:60:5: E265 block comment should start with '# '
+inventory_system.py:63:1: E305 expected 2 blank lines after class or function definition, found 1
